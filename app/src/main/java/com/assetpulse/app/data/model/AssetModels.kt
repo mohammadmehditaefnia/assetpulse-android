@@ -2,7 +2,7 @@ package com.assetpulse.app.data.model
 
 import com.assetpulse.app.data.local.HoldingEntity
 
-const val APP_VERSION = "v1.0.0"
+const val APP_VERSION = "v1.0.1"
 
 enum class AssetCategory {
     CURRENCY,

@@ -509,7 +509,7 @@ class PriceRepository(
             .replace('۶', '6').replace('۷', '7').replace('۸', '8').replace('۹', '9')
             .replace(",", "")
             .trim()
-        val match = Regex("-?\d+(\.\d+)?").find(normalized) ?: return null
+        val match = Regex("-?\\d+(\\.\\d+)?").find(normalized) ?: return null
         return match.value.toDoubleOrNull()
     }
 
